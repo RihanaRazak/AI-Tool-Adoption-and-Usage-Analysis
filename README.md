@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 AI Tool Adoption and Usage Analysis
 
 An Exploratory Data Analysis (EDA) project investigating AI tool adoption, usage patterns, user satisfaction and productivity.
@@ -102,3 +103,7 @@ This project demonstrates the use of Python-based data analysis and visualisatio
 
 ### Productivity and Satisfaction Analysis
 ![Productivity and Satisfaction](screenshots/productivity_satisfaction.png)
+=======
+# AI-Tool-Adoption-and-Usage-Analysis
+An exploratory data analysis project investigating AI tool adoption, usage patterns, user satisfaction and productivity.
+>>>>>>> 63fdec4f282cc5465bcf650a86fdc5fcc2f0a5c8
